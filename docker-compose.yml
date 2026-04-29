@@ -1,0 +1,12 @@
+version: '3.9'
+services:
+  hamkke-site:
+    build: .
+    container_name: hamkke-site
+    ports:
+      - "3000:3000"
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
